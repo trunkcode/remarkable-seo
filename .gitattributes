@@ -7,6 +7,7 @@
 # Remove files using `git archive`.
 .*                     export-ignore
 appveyor.yml           export-ignore
+eslint.config.mjs      export-ignore
 src                    export-ignore
 test/download          export-ignore
 test/title             export-ignore

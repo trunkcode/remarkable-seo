@@ -37,7 +37,6 @@ const remarkableSeo = (md: Remarkable, options?: types.configOptions): void => {
   if (config.link && config.link.includes('title')) {
     const defaultLinkRender = md.renderer.rules.link_open;
 
-    // eslint-disable-next-line camelcase
     md.renderer.rules.link_open = (tokens: Remarkable.LinkOpenToken[], idx: number, ...args: []) => {
       tokens.map((token: Remarkable.LinkOpenToken) => {
         if (token && token.title === '') {
@@ -58,7 +57,6 @@ const remarkableSeo = (md: Remarkable, options?: types.configOptions): void => {
   if (config.download) {
     const defaultLinkRender = md.renderer.rules.link_open;
 
-    // eslint-disable-next-line camelcase
     md.renderer.rules.link_open = (tokens: Remarkable.LinkOpenToken[], idx: number, ...args: []) => {
       let downloadAttr = false;
       tokens.map((token: Remarkable.LinkOpenToken) => {
