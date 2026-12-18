@@ -1,0 +1,19 @@
+{
+	"name": "remarkable-seo",
+	"platform": "npm",
+	"description": "Remarkable plugin that adds titles to links and images, and a download attribute to links marked as downloads.",
+	"accent": "#E879F9",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://www.npmjs.com/package/remarkable-seo",
+	"topics": [
+		"markdown",
+		"npm-package",
+		"remarkable",
+		"remarkable-plugin",
+		"seo"
+	],
+	"license": "MIT"
+}
