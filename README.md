@@ -1,11 +1,11 @@
-# remarkable-seo
+![remarkable-seo](https://raw.githubusercontent.com/trunkcode/remarkable-seo/main/.github/assets/banner.png)
+
+Remarkable plugin that adds titles to links and images, and a download attribute to links marked as downloads.
 
 [![NPM version][npm-image]][npm-url]
 [![Downloads][downloads-image]][npm-url]
 [![Build Status][travis-image]][travis-url]
 [![AppVeyor Build Status][appveyor-image]][appveyor-url]
-
-[Remarkable](https://www.npmjs.com/package/remarkable) plugin adds `title` attribute on URL and image tags and `download` attribute on URL if `title` set to `download`.
 
 ## Install
 
