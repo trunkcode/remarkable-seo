@@ -38,5 +38,5 @@ if (testImage) {
 
 if (testLink) {
   md.use(remarkableSeo, testLink);
-  md.render(testLink);
+  md.render(testString);
 }

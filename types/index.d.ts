@@ -1,23 +1,27 @@
 import { Remarkable } from 'remarkable';
 
-type imageOptions = [
-  'title'
-];
+declare function remarkableSeo(md: Remarkable, options?: remarkableSeo.configOptions): void;
 
-type linkOptions = [
-  'title'
-];
+declare namespace remarkableSeo {
+  type imageOptions = [
+    'title'
+  ];
 
-export declare function remarkableSeo(md: Remarkable, options?: configOptions): void;
+  type linkOptions = [
+    'title'
+  ];
 
-export type configOptions = {
-  download?: boolean | true;
-  image?: imageOptions | [];
-  link?: linkOptions | [];
-};
+  type configOptions = {
+    download?: boolean;
+    image?: imageOptions | [];
+    link?: linkOptions | [];
+  };
 
-export type defaultOptions = {
-  download: boolean;
-  image: imageOptions;
-  link: linkOptions;
-};
+  type defaultOptions = {
+    download: boolean;
+    image: imageOptions;
+    link: linkOptions;
+  };
+}
+
+export = remarkableSeo;

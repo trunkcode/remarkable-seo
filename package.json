@@ -7,20 +7,20 @@
   "files": [
     "LICENSE",
     "index.js",
-    "test/runkitExample.js",
+    "runkitExample.js",
     "types/index.d.ts"
   ],
   "scripts": {
     "build": "rm -f index.js && tsc",
     "lint": "eslint .",
-    "lint:js": "eslint \"**/*.js\"",
-    "lint:ts": "eslint \"**/*.ts\"",
-    "test:download": "mocha test/download/index.test.js",
-    "test:title": "mocha test/title/index.test.js"
+    "lint:fix": "eslint . --fix",
+    "pretest": "npm run build",
+    "test": "node --test test/download/index.test.js test/title/index.test.js",
+    "test:types": "tsd"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/trunkcode/remarkable-seo.git"
+    "url": "git+https://github.com/trunkcode/remarkable-seo.git"
   },
   "keywords": [
     "remarkable",
@@ -39,17 +39,22 @@
   "bugs": {
     "url": "https://github.com/trunkcode/remarkable-seo/issues"
   },
-  "homepage": "https://github.com/trunkcode/remarkable-seo#readme",
-  "runkitExampleFilename": "test/runkitExample.js",
+  "homepage": "https://www.trunkcode.com/products/remarkable-seo/",
+  "runkitExampleFilename": "runkitExample.js",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^20.19.43",
     "@types/remarkable": "^2.0.9",
     "eslint": "^10.17.0",
-    "mocha": "^12.0.3",
     "remarkable": "^2.0.1",
     "tsd": "^0.33.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.76.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "tsd": {
+    "directory": "types"
   }
 }
