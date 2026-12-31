@@ -1,4 +1,4 @@
-import * as types from '../types/index.d';
+import type types from '../types/index';
 import { Remarkable } from 'remarkable';
 
 /**

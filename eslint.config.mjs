@@ -9,7 +9,7 @@ export default tseslint.config(
     files: ['**/*.js'],
     languageOptions: {
       sourceType: 'commonjs',
-      globals: readonly(['__dirname', 'console', 'describe', 'it']),
+      globals: readonly(['__dirname', 'console']),
     },
   },
   {
