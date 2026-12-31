@@ -1,5 +1,12 @@
 # remarkable-seo changelog
 
+## 1.1.3 - Dec 31, 2026
+
+### Fix
+
+- Links and images in the same paragraph each get their own title. Before, an image after a link got the link's text as its title, and a link after an image got no title.
+- Only a link whose title is `download` gets the `download` attribute. Before, every link in the same paragraph got it.
+
 ## 1.1.2 - Dec 31, 2026
 
 ### Fix
