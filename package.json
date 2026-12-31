@@ -1,7 +1,7 @@
 {
   "name": "remarkable-seo",
   "description": "Remarkable plugin adds `title` attribute on URL and image tags and `download` attribute on URL if `title` set to `download`.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "main": "index.js",
   "types": "types/index.d.ts",
   "files": [
@@ -43,13 +43,13 @@
   "runkitExampleFilename": "runkitExample.js",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^20.19.43",
+    "@types/node": "^26.6.12",
     "@types/remarkable": "^2.0.9",
     "eslint": "^10.17.0",
     "remarkable": "^2.0.1",
     "tsd": "^0.33.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "engines": {
     "node": ">=18"
