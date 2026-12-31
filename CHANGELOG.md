@@ -1,6 +1,6 @@
 # remarkable-seo changelog
 
-## 1.1.1 - Dec 31, 2026
+## 1.1.2 - Dec 31, 2026
 
 ### Fix
 

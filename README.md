@@ -4,6 +4,8 @@ Remarkable plugin that adds titles to links and images, and a download attribute
 
 [![NPM version][npm-image]][npm-url]
 [![Downloads][downloads-image]][npm-url]
+[![CI][ci-image]][ci-url]
+[![jsDelivr hits][jsdelivr-image]][jsdelivr-url]
 
 ## Install
 
@@ -92,4 +94,10 @@ const siteConfig = {
 
 [npm-image]: https://img.shields.io/npm/v/remarkable-seo.svg
 [npm-url]: https://www.npmjs.com/package/remarkable-seo
-[downloads-image]: https://img.shields.io/npm/dt/remarkable-seo.svg
+[downloads-image]: https://img.shields.io/npm/dm/remarkable-seo.svg
+
+[ci-url]: https://github.com/trunkcode/remarkable-seo/actions/workflows/ci.yml
+[ci-image]: https://github.com/trunkcode/remarkable-seo/actions/workflows/ci.yml/badge.svg
+
+[jsdelivr-image]: https://img.shields.io/jsdelivr/npm/hm/remarkable-seo
+[jsdelivr-url]: https://www.jsdelivr.com/package/npm/remarkable-seo
