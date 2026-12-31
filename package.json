@@ -43,7 +43,7 @@
   "runkitExampleFilename": "runkitExample.js",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^20.19.43",
+    "@types/node": "^26.6.12",
     "@types/remarkable": "^2.0.9",
     "eslint": "^10.17.0",
     "remarkable": "^2.0.1",
